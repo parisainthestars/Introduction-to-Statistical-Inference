@@ -5,7 +5,6 @@ Parisa Mohammadi · Taught by Mohammadreza A. Dehaqani
 
 [Course overview](ISI%202025%20Overview.pdf) · [Course guidelines](ISI%202025%20Guidlines.pdf) · [Lecture slides](Slides/) · [Midterm cheat sheet](Mid_cheat.pdf) · [Final cheat sheet](Fin_cheat.pdf)
 
-This repository contains my solutions to the five homework sets from *Introduction to Statistical Inference*. Each folder includes the original questions, my solutions and a short explanation of one problem that helped me understand the topic.
 
 ## Homework
 
