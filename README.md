@@ -21,7 +21,7 @@ This repository contains my solutions to the five homework sets from *Introducti
 
 ## What I Learned
 
-One question kept coming up throughout the course. *If I collected the data again, how different would my answer be?*
+*If I collected the data again, how different would my answer be?*
 
 In the first two assignments, I worked out how much sample averages can vary. In the next two, I used that uncertainty to build confidence intervals and decide whether the data supported a claim. In the last assignment, I used the bootstrap to estimate uncertainty by drawing new samples from the data I already had.
 
